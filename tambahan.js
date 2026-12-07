@@ -194,7 +194,7 @@ function tick(){var ms=Math.max(0,OPEN-new Date());var d=Math.floor(ms/864e5),j=
 document.getElementById('cd-d').textContent=d;document.getElementById('cd-j').textContent=p2(j);document.getElementById('cd-m').textContent=p2(m);document.getElementById('cd-s').textContent=p2(s);
 var t=(typeof tasks!=='undefined'&&tasks)?tasks:[];var sisa=t.filter(function(x){return x.status!=='selesai'}).length;var now=new Date();var iso=now.getFullYear()+'-'+p2(now.getMonth()+1)+'-'+p2(now.getDate());var tel=t.filter(function(x){return x.status!=='selesai'&&x.due&&x.due<iso}).length;
 document.getElementById('cd-u').textContent=t.length?('Tinggal '+d+' hari. Masih '+sisa+' dari '+t.length+' tugas belum selesai.'):('Tinggal '+d+' hari.');
-document.getElementById('cd-b').textContent=(tel?tel+' tugas sudah lewat tenggat. ':'')+'Pembukaan: Kamis, 7 Januari 2027.';}
+document.getElementById('cd-b').textContent=(tel?tel+' tugas sudah lewat tenggat. ':'')+'Pembukaan: Jumat, 15 Januari 2027.';}
 tick();setInterval(tick,1000);
 }catch(e){console.error('countdown',e)}})();
 /* Bagian 4: timeline zigzag, tengah hitung mundur, tambah dan hapus tugas, pratinjau proposal */
